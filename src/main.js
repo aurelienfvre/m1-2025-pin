@@ -3,6 +3,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import LenisScroll from "./animations/LenisScroll.js";
 import PinExpand from "./animations/PinExpand.js";
+import HorizontalScroll from "./animations/HorizontalScroll.js";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -22,9 +23,7 @@ class StateOfAIApp {
   setup() {
     new LenisScroll();
     new PinExpand();
-    window.addEventListener("resize", () => {
-      ScrollTrigger.refresh();
-    });
+    new HorizontalScroll();
   }
 }
 

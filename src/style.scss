@@ -109,13 +109,6 @@ img {
   will-change: width, height, opacity, left;
   z-index: 10;
   background-color: $color-white;
-
-  img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-  }
 }
 
 ::-webkit-scrollbar {
@@ -132,5 +125,53 @@ img {
 
   &:hover {
     background: rgba($color-text, 0.3);
+  }
+}
+
+.horizontal-container {
+  display: flex;
+  align-items: center;
+  will-change: transform;
+  height: 100%;
+  width: fit-content;
+}
+
+.horizontal-item {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.horizontal-image {
+  width: 90vw;
+  height: 100%;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.horizontal-text {
+  width: 60vw;
+  padding: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  h2 {
+    font-size: clamp(3rem, 6vw, 8rem);
+    font-weight: 700;
+    margin-bottom: 2rem;
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    font-size: clamp(1.2rem, 2.5vw, 2.5rem);
+    line-height: 1.4;
+    color: rgba($color-text, 0.8);
   }
 }
